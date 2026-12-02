@@ -650,8 +650,12 @@ Explain which approach rewrites commit history and why rebasing a shared branch 
 
 
 a. What are the possible causes of this error?
-
-b. What is the difference between authentication and authorization?
+ Insufficient Repository Permissions
+ Cached OR Wrong Credentials
+ Expired or Under-Scoped Token
+ Branch Protection , Org Policies
+b. authentication :Verifying who you are 
+ authorization: checking whether your account has read, write, or admin access to the repository
 
 ### c. How can you verify the configured remote URL?
 git remote -v
